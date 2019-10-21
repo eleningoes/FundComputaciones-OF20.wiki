@@ -1,4 +1,4 @@
-# **Universidad Nacional de Loja**
+# **Universidad Técnica Particular de Loja**
 # **Tarea N3**
 ## **Nombre:** 
 ## Lenin Toledo
