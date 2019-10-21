@@ -1,4 +1,4 @@
-Universidad Nacional de Loja
+Universidad Técnica Particular de Loja
 Tarea N4
 Nombre: Lenin Toledo
 Fecha:18/10/2019
