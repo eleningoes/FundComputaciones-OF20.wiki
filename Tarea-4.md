@@ -1,10 +1,10 @@
-Universidad Técnica Particular de Loja
-Tarea N4
-Nombre: Lenin Toledo
-Fecha:18/10/2019
-1.	De los ejercicios de algoritmos matemáticos propuestos en la tarea 1 identificar las variables en base a la siguiente tabla.
-1.1.	Proponer al menos 3 algoritmos que resuelvan problemas matemáticos.
-INICIO
+## Universidad Técnica Particular de Loja
+## Tarea N4
+### Nombre: Lenin Toledo
+### Fecha:18/10/2019
+### 1.De los ejercicios de algoritmos matemáticos propuestos en la tarea 1 identificar las variables en base a la siguiente tabla.
+1.1.Proponer al menos 3 algoritmos que resuelvan problemas matemáticos.
+ INICIO
 1- Leer N1, N2, N3
 2- Sumar= (N1 + N2 + N3) 
 3- Escribir Sumar
